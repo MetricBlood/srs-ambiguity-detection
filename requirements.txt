@@ -1,0 +1,5 @@
+pandas
+spacy
+python-docx
+xlsxwriter
+openpyxl
